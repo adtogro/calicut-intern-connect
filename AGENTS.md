@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep application routes on TanStack Start's file-based router; the hosted project does not support Next.js App Router.
+- Keep mock reads behind async service functions and browser-persisted demo state in React Context so a real data provider can replace the mock layer.
